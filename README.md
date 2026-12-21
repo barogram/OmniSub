@@ -87,7 +87,7 @@ Mihomo 完整配置可保留远程 Proxy Provider，由客户端定期拉取节�
 
 ## 下载与更新
 
-从 [OmniSub Releases](https://github.com/barogram/OmniSub/releases/latest) 获取正式版本。[GitHub Container Registry](https://github.com/barogram/OmniSub/pkgs/container/omnisub) 的公开镜像可匿名拉取。
+从 [OmniSub Releases](https://github.com/barogram/OmniSub/releases/latest) 获取正式版本。镜像使用 [barogram/omnisub](https://github.com/barogram/OmniSub/pkgs/container/omnisub)。旧版本的镜像可能尚未迁移。切换前先核对目标标签与该版本发布清单中的摘要，无法拉取时请使用对应平台的 Release 安装包。
 
 | 交付形式 | 平台与格式 |
 | --- | --- |
