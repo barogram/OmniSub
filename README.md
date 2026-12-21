@@ -35,7 +35,7 @@ docker run -d \
   --name omnisub \
   --restart unless-stopped \
   -p 127.0.0.1:25500:25500 \
-  ghcr.io/barogram/omnisub:v1.12.1
+  ghcr.io/barogram/omnisub:v1.12.2
 
 curl -fsS http://127.0.0.1:25500/healthz
 curl -fsS http://127.0.0.1:25500/version

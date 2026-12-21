@@ -1,6 +1,5 @@
-OmniSub v1.12.0 增加 Surge 6 的 VLESS 输出，使用 `target=surge&ver=6`。
-旧版 Surge 参数与 Shadowrocket 节点订阅保持原格式。Stash 可保留 YAML 输入中的
-Reality ML-KEM 开关、支持的 UDP 封装方式及 XHTTP 填充、布局和复用参数。Mihomo / OpenClash 沿用原有转换路径。
+OmniSub v1.12.2 将更新器、安装包和容器镜像的发布地址统一到 barogram。转换规则和客户端参数沿用 v1.12.1。
 
-镜像为 `ghcr.io/barogram/omnisub:v1.12.0`。OpenWrt 包继续沿用原服务名、
-安装路径和配置文件。请用附件中的 SHA256SUMS 及 RELEASE-MANIFEST.json 核对下载。
+使用容器时，将镜像地址改为 `ghcr.io/barogram/omnisub:v1.12.2`。按摘要部署的用户请从本版 RELEASE-MANIFEST.json 获取新摘要，不要沿用旧版本的摘要。
+
+手动升级时请选择对应平台的安装包，用 SHA256SUMS 校验下载。已有配置和挂载路径保持不变。
