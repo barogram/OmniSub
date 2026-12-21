@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   prepare:
-    if: github.repository == 'astralwaveorg/OmniSub'
+    if: github.repository == 'barogram/OmniSub'
     runs-on: ubuntu-latest
     outputs:
       sha: ${{ steps.version.outputs.sha }}
@@ -369,7 +369,7 @@ jobs:
       VERSION: ${{ needs.prepare.outputs.version }}
       REVISION: ${{ needs.prepare.outputs.sha }}
       BUILD_DATE: ${{ needs.prepare.outputs.build_date }}
-      IMAGE: ghcr.io/astralwaveorg/omnisub
+      IMAGE: ghcr.io/barogram/omnisub
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6

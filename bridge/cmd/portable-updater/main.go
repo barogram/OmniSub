@@ -13,7 +13,7 @@ import (
 )
 
 const (
-	repository                 = "astralwaveorg/OmniSub"
+	repository                 = "barogram/OmniSub"
 	stateSchema                = 1
 	defaultCheckInterval       = 24 * time.Hour
 	updaterExitChanged         = 10
