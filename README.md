@@ -7,8 +7,8 @@
 
 将订阅链接、节点链接和规则模板转换为 Mihomo、Stash、Surge 等客户端可用的配置。
 
-[![正式版本](https://img.shields.io/github/v/release/astralwaveorg/OmniSub?label=release&logo=github)](https://github.com/astralwaveorg/OmniSub/releases/latest)
-[![发布构建](https://img.shields.io/github/actions/workflow/status/astralwaveorg/OmniSub/release.yml?branch=release&label=build&logo=githubactions)](https://github.com/astralwaveorg/OmniSub/actions/workflows/release.yml)
+[![正式版本](https://img.shields.io/github/v/release/barogram/OmniSub?label=release&logo=github)](https://github.com/barogram/OmniSub/releases/latest)
+[![发布构建](https://img.shields.io/github/actions/workflow/status/barogram/OmniSub/release.yml?branch=release&label=build&logo=githubactions)](https://github.com/barogram/OmniSub/actions/workflows/release.yml)
 [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-orange)](LICENSE)
 
 [快速开始](#快速开始) · [客户端与格式](#客户端与格式) · [下载与更新](#下载与更新) · [排查问题](#排查问题)
@@ -35,7 +35,7 @@ docker run -d \
   --name omnisub \
   --restart unless-stopped \
   -p 127.0.0.1:25500:25500 \
-  ghcr.io/astralwaveorg/omnisub:v1.12.1
+  ghcr.io/barogram/omnisub:v1.12.1
 
 curl -fsS http://127.0.0.1:25500/healthz
 curl -fsS http://127.0.0.1:25500/version
@@ -91,11 +91,11 @@ Mihomo 完整配置可保留远程 Proxy Provider，由客户端定期拉取节�
 
 ## 下载与更新
 
-从 [OmniSub Releases](https://github.com/astralwaveorg/OmniSub/releases/latest) 获取正式版本。[GitHub Container Registry](https://github.com/astralwaveorg/OmniSub/pkgs/container/omnisub) 的公开镜像可匿名拉取。
+从 [OmniSub Releases](https://github.com/barogram/OmniSub/releases/latest) 获取正式版本。[GitHub Container Registry](https://github.com/barogram/OmniSub/pkgs/container/omnisub) 的公开镜像可匿名拉取。
 
 | 交付形式 | 平台与格式 |
 | --- | --- |
-| Docker | `ghcr.io/astralwaveorg/omnisub`：`linux/amd64`、`linux/arm64`、`linux/arm/v7` |
+| Docker | `ghcr.io/barogram/omnisub`：`linux/amd64`、`linux/arm64`、`linux/arm/v7` |
 | 便携包 | Linux：`amd64`、`arm64`、`armv7`；Windows：`amd64` |
 | OpenWrt | 按设备架构和包管理器选择 `.apk` 或 `.ipk`。继续使用原服务名和配置路径。 |
 
@@ -105,7 +105,7 @@ Mihomo 完整配置可保留远程 Proxy Provider，由客户端定期拉取节�
 
 1. 请求 `/healthz` 检查服务是否就绪，再请求 `/version` 核对版本。
 2. 核对 `target`，然后用少量节点缩小问题范围。如果只想查看转换过程，可加 `explain=true` 获取脱敏诊断；该选项不返回配置文件。
-3. 仍有问题时，到 [OmniSub Issues](https://github.com/astralwaveorg/OmniSub/issues) 提交版本、客户端版本、目标格式和脱敏样例。若响应带有 `X-Request-ID`，请一并提供。
+3. 仍有问题时，到 [OmniSub Issues](https://github.com/barogram/OmniSub/issues) 提交版本、客户端版本、目标格式和脱敏样例。若响应带有 `X-Request-ID`，请一并提供。
 
 不要在 Issue 或日志中粘贴完整订阅地址、节点凭据或未经检查的配置。自行部署时，按访问范围选择 `lan`、`public` 或 `strict` 档位；`lan` 不适合直接暴露到公网。公开入口需要额外配置 TLS、访问控制和限流。安全问题请私下报告；[安全策略](SECURITY.md) 目前列的是上游报告入口。详细配置参见[上游安全与隐私文档](https://github.com/Aethersailor/SubConverter-Extended/wiki/Security-and-Privacy)。
 
