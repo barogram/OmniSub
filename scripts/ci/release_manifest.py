@@ -115,7 +115,7 @@ def create_manifest(
         "assets": assets,
         "images": {
             "ghcr": {
-                "reference": f"ghcr.io/astralwaveorg/omnisub:{version}",
+                "reference": f"ghcr.io/barogram/omnisub:{version}",
                 "digest": ghcr_digest,
                 "revision": revision,
             },

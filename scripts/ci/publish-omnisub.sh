@@ -2,8 +2,8 @@
 set -euo pipefail
 
 : "${VERSION:?}" "${REVISION:?}" "${BUILD_DATE:?}" "${IMAGE:?}" "${GH_TOKEN:?}"
-test "$IMAGE" = ghcr.io/astralwaveorg/omnisub
-test "$GITHUB_REPOSITORY" = astralwaveorg/OmniSub
+test "$IMAGE" = ghcr.io/barogram/omnisub
+test "$GITHUB_REPOSITORY" = barogram/OmniSub
 test "$GITHUB_REF" = refs/heads/release
 test "$(git rev-parse HEAD)" = "$REVISION"
 
